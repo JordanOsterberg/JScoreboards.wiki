@@ -1,3 +1,4 @@
 # Welcome to the JScoreboards Wiki!
 
-You'll find documentation here soon.
+- [Getting Started](https://github.com/JordanOsterberg/JScoreboards/wiki/Getting-Started)
+- [Scoreboard Teams](https://github.com/JordanOsterberg/JScoreboards/wiki/Scoreboard-Teams)
