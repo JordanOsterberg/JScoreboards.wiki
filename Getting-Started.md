@@ -3,9 +3,7 @@ JScoreboards is a wrapper around Spigot's Scoreboard API, purpose built for the 
 
 To get started, you'll need to integrate JScoreboards into your project using Maven or Gradle.
 
-[![](https://jitpack.io/v/JordanOsterberg/JScoreboards.svg)](https://jitpack.io/#JordanOsterberg/JScoreboards)
-
-See [JitPack](https://jitpack.io/#JordanOsterberg/JScoreboards) to grab the repository and dependency info.
+See the README to get Maven repository information to add it into your project.
 
 ## Your First Scoreboard
 There are 2 types of scoreboards- Global, and Per Player. You have 2 options for each of these types: functional or method based:
